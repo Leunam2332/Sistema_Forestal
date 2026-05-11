@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+
+data/*.db
+data/*.db-*
+data/backups/
+data/excel_bd_path.txt
+
+temp_*.py
+_patch*.py
+app_new.py
+
+.venv/
+venv/
+env/
+.vscode/
